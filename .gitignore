@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/AndroidManifest.xml
+!/Main.java
+!/DesktopClient.cs
+!/server.js
+!/updates.js
+!/UpdateFile.java
+!/index.html
+!/Start.cmd
+!/Build-Android.ps1
+!/Build-Windows.ps1
